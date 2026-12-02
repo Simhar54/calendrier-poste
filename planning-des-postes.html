@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planning des postes</title>
+  <link rel="stylesheet" href="planning.css">
+  <script src="planning.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Planning des postes</h1>
+    <div class="picker">
+      <label for="date">Choisir une date</label>
+      <input id="date" type="date" value="2027-01-03">
+      <button id="today" type="button">Aujourd’hui</button>
+    </div>
+  </header>
+  <section class="calendar" aria-labelledby="month">
+    <div class="toolbar">
+      <h2 id="month" aria-live="polite"></h2>
+      <div class="navigation">
+        <button id="previous" type="button" aria-label="Mois précédent">‹</button>
+        <button id="next" type="button" aria-label="Mois suivant">›</button>
+      </div>
+    </div>
+    <div class="weekdays" aria-hidden="true">
+      <span>Lun</span><span>Mar</span><span>Mer</span><span>Jeu</span><span>Ven</span><span>Sam</span><span>Dim</span>
+    </div>
+    <div id="days" class="days"></div>
+    <ul class="legend" aria-label="Couleurs des postes">
+      <li class="night">Nuit</li><li class="morning">Matin</li><li class="afternoon">Après-midi</li><li class="rest">Repos</li>
+    </ul>
+  </section>
+  <section class="detail" aria-live="polite" aria-atomic="true">
+    <p id="day"></p>
+    <h2 id="shift"></h2>
+    <p id="hours"></p>
+    <p class="note">Les nuits figurent à la date de prise de poste.</p>
+  </section>
+</main>
+</body>
+</html>
