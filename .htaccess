@@ -1,3 +1,5 @@
+DirectoryIndex index.html
+
 RewriteEngine On
 RewriteCond %{HTTP:X-Forwarded-Proto} !^https$ [NC]
 RewriteCond %{HTTPS} !^on$ [NC]
